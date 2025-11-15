@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Tic Tac Toe</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <main>
+    <h1>Tic Tac Toe</h1>
+    <p id="turn-text">Enter player names and choose a mode</p>
+
+    <!-- Winner Banner -->
+    <h2 id="winner-banner" class="hide"></h2>
+
+    <!-- Player Name Input -->
+    <div class="player-inputs">
+      <input type="text" id="player-o" placeholder="Enter Player O name" />
+      <input type="text" id="player-x" placeholder="Enter Player X name" />
+      <button id="set-names">Set Names</button>
+    </div>
+
+    <!-- Mode Selection -->
+    <div class="mode-select">
+      <button id="friend-mode">👥 Play vs Friend</button>
+      <button id="computer-mode">🤖 Play vs Computer</button>
+    </div>
+
+    <!-- Scoreboard -->
+    <div class="scoreboard">
+      <p><span id="o-name">O</span> Wins: <span id="o-score">0</span></p>
+      <p><span id="x-name">X</span> Wins: <span id="x-score">0</span></p>
+      <p>Draws: <span id="draw-score">0</span></p>
+    </div>
+
+    <!-- Game Board -->
+    <div class="container">
+      <div class="game">
+        <button class="box"></button>
+        <button class="box"></button>
+        <button class="box"></button>
+        <button class="box"></button>
+        <button class="box"></button>
+        <button class="box"></button>
+        <button class="box"></button>
+        <button class="box"></button>
+        <button class="box"></button>
+      </div>
+    </div>
+
+    <button id="reset-btn">Reset Game</button>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
